@@ -71,3 +71,29 @@ The slowest kind of loop, avoid these if possible
     for i = 0 : i < 10 : i++; {
         // do something here
     }
+
+## Functions
+Functions are a bit different from other languages, just follow the example below
+
+    function add : x, y {
+        return x + y;
+    }
+    
+    add(10, 5); // should return 15
+
+If you don't want any parameters, just omit that part from the function declaration.
+
+    function myFunc {
+        return "Hello world";
+    }
+    
+    myFunc(); // should return Hello World
+
+If you want to return nothing, just don't put a return statement inside the function, and null will be returned by default. You can also return null for flow control reasons.
+
+    function parseNumber : myString {
+        if !myString.isNumber() {
+            return null;
+        }
+        return myString.toNumber();
+    }
