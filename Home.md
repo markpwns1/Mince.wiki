@@ -138,3 +138,36 @@ Methods are also a bit different, but very similar to functions
     }
 
 Remember, to access a field inside a class you **must** type _this_ before the name.
+### Constructors
+Constructors are just methods named 'new'
+
+    class MyClass {
+        public field myField = 40; // a public field
+        private field secondField = [ 1, 20, 39, "abc" ]; // a private field
+        field anotherField = "string"; // fields are private by default
+
+        // same syntax as functions, except replace 'function' with 'method'
+        public method new : anotherField { 
+            this.anotherField = anotherField;
+        }
+    }
+
+And now it can be instantiated like this
+
+    instantiated = new MyClass("a parameter");
+
+### Properties
+Mince also contains C#-like properties
+
+    class MyClass {
+        private field secretVariable = "shhh! secret!";
+        public property notSoSecretProperty {
+            getter {
+                return this.secretVariable;
+            }
+            // If no setter is included, the variable is readonly
+            // 'value' can be named to anything
+            setter : value { 
+                this.secretVariable = value;
+            }
+        }
