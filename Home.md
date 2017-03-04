@@ -12,5 +12,6 @@ It contains classes like File, Socket, Date, Time, etc... that let you manipulat
 
 ## Getting Started
 Mince is super simple, especially if you've programmed before. The classic "Hello World" example is as easy as two lines:
+
     console.print("Hello world!"); // prints hello world
     console.readKey(); // waits for keypress before ending program
