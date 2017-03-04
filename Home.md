@@ -183,15 +183,15 @@ Dynamics are a very powerful special kind of object. Variables can be created in
 Dynamics can be made in another way too, using some syntactic sugar. Doing it the following way will also let you declare variables inside the dynamic at instantiation.
 
     myDynamic = { 
-        myNewVar = "foo bar";
+        myNewVar = "foo bar"
     };
 
 This can be used to return "multiple variables" from a function, even though you just return a dynamic
 
     function divide : dividend, divisor {
         return {
-            quotient = dividend / divisor;
-            remainder = dividend.mod(divisor);
+            quotient = dividend / divisor,
+            remainder = dividend.mod(divisor)
         };
     }
     dummy = divide(10, 20).quotient; // dummy should equal 0.5
