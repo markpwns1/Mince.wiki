@@ -15,3 +15,12 @@ Mince is super simple, especially if you've programmed before. The classic "Hell
 
     console.print("Hello world!"); // prints hello world
     console.readKey(); // waits for keypress before ending program
+
+## Variables
+Creating variables is also rather simple.
+
+    global myVar = "foo bar"; // this variable can now be accessed anywhere
+    myOtherVar = 1 + 1; // variables without 'global' can only be accessed within their scope
+
+    myVar = 25; // variables can be re-assigned like this
+    free myVar; // now myVar no longer exists
