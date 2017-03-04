@@ -97,3 +97,6 @@ If you want to return nothing, just don't put a return statement inside the func
         }
         return myString.toNumber();
     }
+    
+    parseNumber("this is a string"); // should return null
+    parseNumber("100.56"); // should return 100.56
