@@ -7,6 +7,7 @@ It is fully functional and supports:
 * Functions
 * If, else if and else statements
 * While loops, until loops, for loops and for each loops
+* Dynamic object (a special kind of object)
 
 It contains classes like File, Socket, Date, Time, etc... that let you manipulate files, send messages, tell the date and things of that nature. Mince, at the moment, is used only for console applications, but in theory could work for WinForms, game development, etc... Mince is only the language, libraries can be made for it to support those things, and making libraries is very easy.
 
