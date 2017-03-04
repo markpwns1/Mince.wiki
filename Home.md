@@ -196,3 +196,9 @@ This can be used to return "multiple variables" from a function, even though you
     }
     dummy = divide(10, 20).quotient; // dummy should equal 0.5
     dummy = divide(10, 20).remainder; // dummy should equal 10
+
+## System Classes and Members
+If you want to know what you can do with a string, or what console can do, just check out the source code. All classes are in the Types folder.
+
+## Making Your Own Library
+If you want to know how to make your own library, check out MinceLibrary in the source code. Drag the .dll you compile into the lib folder of any mince program or compiler and you're set!
