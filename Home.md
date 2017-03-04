@@ -24,3 +24,15 @@ Creating variables is also rather simple.
 
     myVar = 25; // variables can be re-assigned like this
     free myVar; // now myVar no longer exists
+
+## If statements
+If statements are mostly the same as in other languages. Brackets between 'if' and '{' are optional.
+
+    input = console.readLine();
+    if input == "foo" {
+        // do something here
+    } else if input == "bar" {
+        // do something else here
+    } else {
+        // do something even else here
+    }
