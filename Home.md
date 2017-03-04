@@ -101,3 +101,40 @@ If you want to return nothing, just don't put a return statement inside the func
     
     parseNumber("this is a string"); // should return null
     parseNumber("100.56"); // should return 100.56
+
+## Classes
+Classes are very different from other languages in Mince
+
+    class MyClass {
+        
+    }
+
+At this point it looks normal, however once you want to add fields and things to the class it gets different.
+### Fields
+
+    class MyClass {
+        public field myField = 40; // a public field
+        private field secondField = [ 1, 20, 39, "abc" ]; // a private field
+        field anotherField = "string"; // fields are private by default
+    }
+
+### Instantiating classes
+Now to instantiate the class above that we just made, all we need to do is
+
+    instantiated = new MyClass();
+
+### Methods
+Methods are also a bit different, but very similar to functions
+
+    class MyClass {
+        public field myField = 40; // a public field
+        private field secondField = [ 1, 20, 39, "abc" ]; // a private field
+        field anotherField = "string"; // fields are private by default
+
+        // same syntax as functions, except replace 'function' with 'method'
+        public method getSecondField { 
+            return this.secondField;
+        }
+    }
+
+Remember, to access a field inside a class you **must** type _this_ before the name.
