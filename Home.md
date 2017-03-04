@@ -36,3 +36,38 @@ If statements are mostly the same as in other languages. Brackets between 'if' a
     } else {
         // do something even else here
     }
+
+## Loops
+Loops in Mince don't differ much from other languages either.
+### While loops
+While loops are the fastest kind of loops, and are recommended.
+
+    i = 0;
+    while i < 10 {
+        // do something
+        i++;
+    }
+
+### Until loops
+Until loops are simply inverted while loops
+
+    i = 0;
+    until i == 10 {
+        // do something here
+        i++;
+    }
+
+### Foreach loops
+Foreach loops are the 2nd fastest kind of loop, and are done like this
+
+    array = [ "a", "b", "c", "d" ]
+    foreach item in array {
+        // do something with item here
+    }
+
+### For loops
+The slowest kind of loop, avoid these if possible
+
+    for i = 0 : i < 10 : i++; {
+        // do something here
+    }
