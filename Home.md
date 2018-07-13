@@ -58,6 +58,8 @@ Until loops are simply inverted while loops
         i++;
     }
 
+If you printed the value of `i` each time, it should output every integer from 0 to 9
+
 ### Foreach loops
 Foreach loops are the 2nd fastest kind of loop, and are done like this
 
